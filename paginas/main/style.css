@@ -12,6 +12,10 @@ html, body {
     height: 100%;
 }
 
+button:hover {
+    background-color: #CCCCCC;
+}
+
 header {
     background-color: green;
     width: 100%;
@@ -20,40 +24,62 @@ header {
     margin-bottom: 1%;
 }
 
-header img {
-    width: 6%;
+.header-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
     height: 100%;
 }
 
+.header-content img {
+    width: 6%;
+    height: 80%;
+}
+
 .header-text {
-    position: relative;
-    left: 0%;
-    bottom: 100%;
     color: white;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     flex-direction: column;
 }
 
+.header-content button {
+    width: 4%;
+    height: 80%;
+    border-radius: 10%;
+}
+
+.header-content button img {
+    width: 80%;
+    height: 80%;
+}
+
 nav {
-    color: white;
     background-color: green;
     display: flex;
     flex-direction: row;
     justify-content: space-around;
     align-items: center;
     width: 100%;
-    height: 5%;
+    height: 6%;
 }
 
-.nav-main-content-change {
+nav button {
     display: flex;
-    flex-direction: row;
-    justify-content: space-around;
+    justify-content: center;
     align-items: center;
-    width: 100%;
-    height: 10%;
+    border-radius: 10%;
+    width: 8%;
+    height: 80%;
+}
+
+nav img {
+    width: 20%;
+    height: 100%;
 }
 
 main {
@@ -116,4 +142,12 @@ footer {
 .footer-button img {
     width: 40%;
     height: 100%;
+}
+
+.main-content-subject-books-page-link {
+    border-radius: 20%;
+    width: 30%;
+    height: 15%;
+    padding: 2.0%;
+    overflow-wrap: break-word;
 }
