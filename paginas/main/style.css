@@ -83,7 +83,6 @@ nav img {
 }
 
 main {
-    color: white;
     display: flex;
     flex-direction: row;
     justify-content: left;
@@ -117,12 +116,14 @@ main {
 }
 
 .acessibility-tools {
+    display: flex;
+    justify-content: right;
+    align-items: center;
     width: auto;
     height: auto;
 }
 
 footer {
-    color: white;
     background-color: green;
     display: flex;
     flex-direction: row;
