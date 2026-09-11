@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>PEA</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <div class="header-content">
+                <img src="https://www.ifms.edu.br/marcaifms.png/@@images/image.png">
+                <div class="header-text">
+                    <h1>PEA</h1>
+                    <h2>Projeto de Ensino Acessível</h2>
+                </div>
+                <button onclick="open_main_page()">
+                    <img src="/conteudo/imagens/pagina_inicial.png">
+                </button>
+            </div>
+        </header>
+        <nav>
+            <button>
+                <img src="/conteudo/imagens/seta_para_esquerda.png" alt="Voltar a página de matérias e livros anterior no conteúdo principal do site">
+            </button>
+            <button>
+                <img src="/conteudo/imagens/seta_para_direita.png" alt="Passar uma página a frente de matérias e livros no conteúdo principal do site">
+            </button>
+        </nav>
+        <main>
+            <div class="acessibility-tools">
+                <div vw class="enabled">
+                    <div vw-access-button class="active"></div>
+                    <div vw-plugin-wrapper>
+                        <div class="vw-plugin-top-wrapper"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="main-content-subject">
+                <button class="main-content-subject-books-page-link" id="subject_one">
+                    <p>Matemática</p>
+                </button>
+                <button class="main-content-subject-books-page-link" id="subject_two">
+                    <p>Física</p>
+                </button>
+                <button class="main-content-subject-books-page-link" id="subject_three">
+                    <p>Química</p>
+                </button>
+            </div>
+            <div class="main-content-examples">
+                <div class="main-content-examples-book-page-link" id="example_one">
+                    <a href=""></a>
+                    <a href=""></a>
+                    <a href=""></a>
+                </div>
+                <div class="main-content-examples-book-page-link" id="example_two">
+                    <a href=""></a>
+                    <a href=""></a>
+                    <a href=""></a>
+                </div>
+                <div class="main-content-examples-book-page-link">
+                    <a href=""></a>
+                    <a href=""></a>
+                    <a href=""></a>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <button class="footer-button" onclick="open_help_page()">
+                <img src="/conteudo/imagens/imagem_ajudar.png" alt="Botão que abre a página de suporte, onde contém informações de auxília para pesssoas com deficiência auditiva e visual">
+            </button>
+            <button class="footer-button" onclick="open_report_page()">
+                <img src="/conteudo/imagens/imagem_reportar.png" alt="Botão que abre a página de reportar erros ou melhorias aos desenvolvedores do site">
+            </button>
+            <button class="footer-button" onclick="open_about_page()">
+                <img src="/conteudo/imagens/imagem_sobre_nos.png" alt="Botão que abre a página de informações sobre os criadores ou representantes do website PEA, como e-mail de contato, número de celular e etc">
+            </button>
+        </footer>
+        <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+        <script>
+            new window.VLibras.Widget('https://vlibras.gov.br/app');
+        </script>
+        <script src="javascript.js"></script>
+    </body>
+</html>
