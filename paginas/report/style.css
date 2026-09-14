@@ -58,64 +58,27 @@ header {
     height: 80%;
 }
 
-nav {
-    background-color: green;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-around;
-    align-items: center;
-    width: 100%;
-    height: 6%;
-}
-
-nav button {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border-radius: 10%;
-    width: 8%;
-    height: 80%;
-}
-
-nav img {
-    width: 20%;
-    height: 100%;
-}
-
 main {
     display: flex;
     flex-direction: row;
     justify-content: left;
     align-items: center;
-    width: 92%;
-    height: 80%;
-    padding: 1rem;
-    gap: 5%;
-}
-
-.main-content-subject {
-    background-color: lightgrey;
-    border-top: solid 4px red;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-around;
-    align-items: center;
-    width: 80%;
-    height: 80%;
-}
-
-.main-content-examples {
-    background-color: lightgrey;
-    border-top: solid 4px red;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-around;
-    align-items: center;
     width: 100%;
     height: 80%;
+    padding: 1%;
+    gap: 2.5%;
 }
 
-.acessibility-tools {
+.main-content {
+    background-color: lightgrey;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 45%;
+    height: 80%;
+}
+.main-acessibility-tools {
     display: flex;
     justify-content: right;
     align-items: center;
@@ -143,12 +106,4 @@ footer {
 .footer-button img {
     width: 40%;
     height: 100%;
-}
-
-.main-content-subject-books-page-link {
-    border-radius: 20%;
-    width: 30%;
-    height: 15%;
-    padding: 2.0%;
-    overflow-wrap: break-word;
 }
