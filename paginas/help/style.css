@@ -14,7 +14,7 @@ html, body {
 
 button {
     font-weight: bold;
-    border-radius: 10%;
+    border: 1px solid black;
     cursor: pointer;
 }
 
@@ -56,7 +56,6 @@ header {
 .header-content button {
     width: 4%;
     height: 80%;
-    border-radius: 10%;
 }
 
 .header-content button img {
@@ -122,8 +121,6 @@ footer {
 .footer-button {
     width: 10%;
     height: 80%;
-    border-radius: 10%;
-    cursor: pointer;
 }
 
 .footer-button img {

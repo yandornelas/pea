@@ -14,7 +14,7 @@ html, body {
 
 button {
     font-weight: bold;
-    border-radius: 10%;
+    border: 1px solid black;
     cursor: pointer;
 }
 
@@ -83,6 +83,7 @@ main {
     align-items: center;
     width: 80%;
     height: 90%;
+    margin-left: 8%;
     gap: 20%;
 }
 
