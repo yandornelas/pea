@@ -151,7 +151,7 @@ function open_second_book_page() {
     }
 }
 
-function open_second_book_page() {
+function open_third_book_page() {
     if (book_page_number == 0) {
         window.location.href = "../subjects/books/history/history.html";
     } else if (book_page_number == 1) {
@@ -187,7 +187,7 @@ function open_second_video_page() {
     }
 }
 
-function open_second_video_page() {
+function open_third_video_page() {
     if (book_page_number == 0) {
         window.location.href = "../subjects/videos/history/history.html";
     } else if (book_page_number == 1) {

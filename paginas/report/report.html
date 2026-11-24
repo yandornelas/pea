@@ -23,11 +23,27 @@
             <div class="main-content">
                 <div class="main-content-text">
                     <strong>Bem vindo a página de Reportagem de erros ou melhorias</strong>
-                    <strong>Escolha a baixo seu tipo de reclamação sua</strong>
+                    <p>Escreva a baixo sua reclamação e retornaremos uma resposta a seu e-mail assim que possível.</p>
                 </div>
-                <div class="main-content-choice">
-                    <button onclick="reportError()">Erro(s)</button>
-                    <button onclick="reportImprovement()">Melhoria(s)</button>
+                <div class="main-content-report">
+                    <form action="mailto:" method="post" enctype="text/plain">
+                        <div class="form-group">
+                            <label for="name">Nome:</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <br>
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <br>
+                        <div class="form-group">
+                            <label for="message">Mensagem:</label>
+                            <textarea id="message" name="message" rows="4" required></textarea>
+                        </div>
+                        <br>
+                        <input id="submit" type="submit" value="Enviar">
+                    </form>
                 </div>
             </div>
         </main>
