@@ -1,3 +1,18 @@
+document.addEventListener('keydown', function(event) {
+    if (event.key === 'i') {
+        window.location.href = "../main/main.html";
+    }
+    if (event.key === 's') {
+        window.location.href = "../about/about.html";
+    }
+    if (event.key === 'e') {
+        window.location.href = "../report/report.html";
+    }
+    if (event.key === 'a') {
+        window.location.href = "../help/help.html";
+    }
+});
+
 function open_about_page() {
     window.location.href = "../about/about.html";
 }

@@ -2,6 +2,21 @@ let book_page_number = 0;
 
 let video_page_number = 0;
 
+document.addEventListener('keydown', function(event) {
+    if (event.key === 'i') {
+        window.location.href = "../main/main.html";
+    }
+    if (event.key === 's') {
+        window.location.href = "../about/about.html";
+    }
+    if (event.key === 'e') {
+        window.location.href = "../report/report.html";
+    }
+    if (event.key === 'a') {
+        window.location.href = "../help/help.html";
+    }
+});
+
 function define_starter_subjects() {
     if (book_page_number == 0 && video_page_number == 0) {
         document.getElementById("book_one").innerHTML = "Matemática";
