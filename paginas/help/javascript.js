@@ -1,6 +1,6 @@
 document.addEventListener('keydown', function(event) {
     if (event.key === 'i') {
-        window.location.href = "../main/main.html";
+        window.location.href = "../main/index.html";
     }
     if (event.key === 's') {
         window.location.href = "../about/about.html";
@@ -22,7 +22,7 @@ function open_help_page() {
 }
 
 function open_main_page() {
-    window.location.href = "../main/main.html";
+    window.location.href = "../main/index.html";
 }
 
 function open_report_page() {
