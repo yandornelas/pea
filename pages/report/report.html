@@ -1,67 +1,37 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>PEA</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <header>
-            <div class="header-content">
-                <img src="/conteudo/imagens/ifms.png">
-                <div class="header-text">
-                    <h1>PEA</h1>
-                    <h2>Projeto de Ensino Acessível</h2>
-                </div>
-                <button onclick="open_main_page()" class="page-button">
-                    <img src="/conteudo/imagens/pagina_inicial.svg">
-                </button>
-            </div>
-        </header>
-        <main>
-            <div class="main-content">
-                <div class="main-content-text">
-                    <strong>Bem vindo a página de reportar de erros ou melhorias</strong>
-                    <p>Escreva a baixo sua reclamação e retornaremos uma resposta a seu e-mail assim que possível.</p>
-                </div>
-                <div class="main-content-report">
-                    <form action="" method="post" enctype="text/plain">
-                        <div class="form-group">
-                            <label for="name">Nome:</label>
-                            <input type="text" id="name" name="name" required>
-                        </div>
-                        <br>
-                        <div class="form-group">
-                            <label for="email">Email:</label>
-                            <input type="email" id="email" name="email" required>
-                        </div>
-                        <br>
-                        <div class="form-group">
-                            <label for="message">Mensagem:</label>
-                            <textarea id="message" name="message" rows="4" required></textarea>
-                        </div>
-                        <br>
-                        <input id="submit" type="submit" value="Enviar">
-                    </form>
-                </div>
-            </div>
-        </main>
-        <footer>
-            <button class="page-button" onclick="open_help_page()">
-                <img src="/conteudo/imagens/pagina_ajuda.svg" alt="Botão que abre a página de suporte, onde contém informações de auxília para pesssoas com deficiência auditiva e visual">
-            </button>
-            <button class="page-button" onclick="open_report_page()">
-                <img src="/conteudo/imagens/reportar_erros.svg" alt="Botão que abre a página de reportar erros ou melhorias aos desenvolvedores do site">
-            </button>
-            <button class="page-button" onclick="open_about_page()">
-                <img src="/conteudo/imagens/sobre_nos.svg" alt="Botão que abre a página de informações sobre os criadores ou representantes do website PEA, como e-mail de contato, número de celular e etc">
-            </button>
-        </footer>
-        <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
-        <script>
-            new window.VLibras.Widget('https://vlibras.gov.br/app');
-        </script>
-        <script src="javascript.js"></script>
-    </body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reportar erros | PEA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/style.css">
+<script src="../shared/javascript.js"></script>
+</head>
+<body>
+<div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="site">
+<div class="wrap top">
+<a class="brand" href="../main/main.html"><img src="../../conteudo/imagens/ifms.png" alt="Logotipo do IFMS, Campus Três Lagoas"><span><b>PEA</b>Projeto Estudantil Acessível</span></a>
+<div class="tools"></div>
+</div>
+<nav class="wrap" aria-label="Principal"><ul><li><a href="../main/main.html"><img src="../../conteudo/imagens/pagina_inicial.svg" alt="">Início</a></li><li><a href="../help/help.html"><img src="../../conteudo/imagens/pagina_ajuda.svg" alt="">Ajuda</a></li><li><a href="../report/report.html" aria-current="page"><img src="../../conteudo/imagens/reportar_erros.svg" alt="">Reportar erros</a></li><li><a href="../about/about.html"><img src="../../conteudo/imagens/sobre_nos.svg" alt="">Sobre nós</a></li></ul></nav>
+</header>
+<main id="conteudo"><div class="wrap">
+<h1>Reportar erros ou melhorias</h1>
+<p class="text">Conte o que encontrou ou o que podemos melhorar. Respondemos no seu e-mail assim que possível.</p>
+<!-- TODO: trocar action pelo endereço que recebe o formulário (Formspree, Google Forms, servidor próprio). -->
+<form action="" method="post">
+<div><label for="name">Nome</label><input type="text" id="name" name="name" autocomplete="name" required></div>
+<div><label for="email">E-mail</label><input type="email" id="email" name="email" autocomplete="email" required></div>
+<div><label for="message">Mensagem</label><textarea id="message" name="message" rows="5" required></textarea></div>
+<button class="btn" type="submit">Enviar mensagem</button>
+</form>
+</div></main>
+<footer class="site"><div class="wrap">PEA, Projeto Estudantil Acessível.<br>IFMS, Campus Três Lagoas, Curso Técnico em Informática.</div></footer>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>new window.VLibras.Widget('https://vlibras.gov.br/app');</script>
+</body>
 </html>

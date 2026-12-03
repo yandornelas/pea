@@ -1,82 +1,51 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>PEA</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <header>
-            <div class="header-content">
-                <img src="/conteudo/imagens/ifms.png">
-                <div class="header-text">
-                    <h1>PEA</h1>
-                    <h2>Projeto de Ensino Acessível</h2>
-                </div>
-                <button onclick="open_main_page()" class="page-button">
-                    <img src="/conteudo/imagens/pagina_inicial.svg">
-                </button>
-            </div>
-        </header>
-        <main>
-            <div class="main-content">
-                <p>
-                    Somos uma equipe de estudantes do Curso Técnico em Informática do IFMS focados em desenvolver soluções tecnológicas 
-                    inclusivas. Nosso objetivo é utilizar do nosso aprendizado em desenvolvimento web para eliminar barreiras de comunicação 
-                    e aprendizagem no ensino digital. A equipe é composta por Yan Vitor Ferreira Dornelas, criador e desenvolvedor da ideia
-                    do website Projeto de Ensino Acessível, Nicolas Rodrigues, documentador das ideias propostas pelo nosso grupo e auxiliar 
-                    de design e apresentação junto a Matheus Palhares Coltinho Mallmann que é o nosso principal designer e auxiliar geral.
-                    Nossa motivação e enfoque na solução de problemas que o site PEA proporciona se baseia em dados e informações, que separamos
-                    em categórias diferentes mas de mesma importância, o Cenário Atual da sociedade brasileira em relação a adaptação de plataformas
-                    digitais para pessoas com deficiências audiovisuais, os Impactos da incapacidade de adaptação e auxílio a este estudantes e 
-                    Dados e Estátiscas em relação a quantidade de afetados.
-                    O Cenário Atual 
-                    A maioria das plataformas educacionais digitais atuais é desenvolvida sem priorizar diretrizes universais de acessibilidade 
-                    (como a WCAG). Isso cria uma barreira significativa para estudantes com deficiência visual (cegos ou com baixa visão) e 
-                    deficiência auditiva (surdos ou hipoacúsicos). Enquanto conteúdos em áudio e vídeo não possuem legendas descritivas ou 
-                    tradução em Libras para surdos, a navegação visual e a falta de leitores de tela otimizados impedem o uso autônomo por pessoas 
-                    cegas. A inclusão digital na educação é um direito garantido por lei, mas raramente executado com eficiência técnica nas 
-                    ferramentas atuais. 
-                    Os Impactos 
-                    Ineficiência A (Perda de Tempo e Autonomia): Estudantes com deficiência gastam horas tentando adaptar conteúdos ou dependem do 
-                    auxílio constante de terceiros (membros da família, leitores ou tutores) para navegar nas plataformas e realizar tarefas simples.
-                    Custo Elevado B (Impacto Operacional e Financeiro): Instituições de ensino e alunos enfrentam custos altos com a contratação 
-                    individualizada de ledores/intérpretes ou com a aquisição de softwares proprietários de tecnologia assistiva de valor elevado.
-                    Falta de Acessibilidade C (Exclusão Educacional): A ausência de marcações semânticas em HTML, falta de contraste, menus acessíveis 
-                    via teclado e falta de vídeos em Libras (L1 para a comunidade surda) resultam em alta taxa de desmotivação e evasão escolar desses 
-                    estudantes.
-                    Os Dados e Estatísticas
-                    De acordo com o IBGE, mais de 17 milhões de pessoas possuem algum tipo de deficiência no Brasil, sendo a deficiência visual 
-                    e auditiva duas das mais expressivas. Pesquisas de acessibilidade em sites brasileiros apontam que menos de 1% das plataformas 
-                    web cumprem integralmente as diretrizes de acessibilidade digital (WCAG/eMAG), tornando a internet educacional um ambiente em 
-                    grande parte inalcançável para essa população.
-                </p>
-            </div>
-            <div class="main-acessibility-tools">
-                <div vw class="enabled">
-                    <div vw-access-button class="active"></div>
-                    <div vw-plugin-wrapper>
-                        <div class="vw-plugin-top-wrapper"></div>
-                    </div>
-                </div>
-            </div>
-        </main>
-        <footer>
-            <button class="page-button" onclick="open_help_page()">
-                <img src="/conteudo/imagens/pagina_ajuda.svg" alt="Botão que abre a página de suporte, onde contém informações de auxília para pesssoas com deficiência auditiva e visual">
-            </button>
-            <button class="page-button" onclick="open_report_page()">
-                <img src="/conteudo/imagens/reportar_erros.svg" alt="Botão que abre a página de reportar erros ou melhorias aos desenvolvedores do site">
-            </button>
-            <button class="page-button" onclick="open_about_page()">
-                <img src="/conteudo/imagens/sobre_nos.svg" alt="Botão que abre a página de informações sobre os criadores ou representantes do website PEA, como e-mail de contato, número de celular e etc">
-            </button>
-        </footer>
-        <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
-        <script>
-            new window.VLibras.Widget('https://vlibras.gov.br/app');
-        </script>
-        <script src="javascript.js"></script>
-    </body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sobre nós | PEA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="../shared/style.css">
+<script src="../shared/javascript.js"></script>
+</head>
+<body>
+<div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="site">
+<div class="wrap top">
+<a class="brand" href="../main/main.html"><img src="../../conteudo/imagens/ifms.png" alt="Logotipo do IFMS, Campus Três Lagoas"><span><b>PEA</b>Projeto Estudantil Acessível</span></a>
+<div class="tools"></div>
+</div>
+<nav class="wrap" aria-label="Principal"><ul><li><a href="../main/main.html"><img src="../../conteudo/imagens/pagina_inicial.svg" alt="">Início</a></li><li><a href="../help/help.html"><img src="../../conteudo/imagens/pagina_ajuda.svg" alt="">Ajuda</a></li><li><a href="../report/report.html"><img src="../../conteudo/imagens/reportar_erros.svg" alt="">Reportar erros</a></li><li><a href="../about/about.html" aria-current="page"><img src="../../conteudo/imagens/sobre_nos.svg" alt="">Sobre nós</a></li></ul></nav>
+</header>
+<main id="conteudo"><div class="wrap">
+<h1>Sobre nós</h1>
+<div class="text">
+<p>Somos uma equipe de estudantes do Curso Técnico em Informática do IFMS, focada em desenvolver soluções tecnológicas inclusivas. Usamos o que aprendemos em desenvolvimento web para eliminar barreiras de comunicação e aprendizagem no ensino digital.</p>
+</div>
+<h2>Quem faz o PEA</h2>
+<ul class="cards">
+<li><strong>Yan Vitor Ferreira Dornelas</strong><br>Criador da ideia e desenvolvedor do site.</li>
+<li><strong>Nicolas Rodrigues</strong><br>Documenta as ideias do grupo e ajuda no design e na apresentação.</li>
+<li><strong>Matheus Palhares Coltinho Mallmann</strong><br>Principal designer e auxiliar geral.</li>
+</ul>
+<div class="text">
+<p>Nossa motivação vem de dados e informações que organizamos em três partes de igual importância: o cenário atual, os impactos da falta de adaptação e os números de pessoas afetadas.</p>
+<h2>O cenário atual</h2>
+<p>A maioria das plataformas educacionais digitais é desenvolvida sem priorizar diretrizes universais de acessibilidade, como a WCAG. Isso cria uma barreira para estudantes com deficiência visual (cegos ou com baixa visão) e com deficiência auditiva (surdos ou hipoacúsicos). Enquanto conteúdos em áudio e vídeo não têm legendas descritivas nem tradução em Libras, a navegação visual e a falta de leitores de tela otimizados impedem o uso autônomo por pessoas cegas. A inclusão digital na educação é um direito garantido por lei, mas raramente é executada com eficiência técnica nas ferramentas atuais.</p>
+<h2>Os impactos</h2>
+<ul>
+<li><strong>Perda de tempo e autonomia.</strong> Estudantes com deficiência gastam horas adaptando conteúdos ou dependem de familiares, leitores ou tutores para tarefas simples.</li>
+<li><strong>Custo elevado.</strong> Instituições e alunos arcam com a contratação de ledores e intérpretes ou com softwares caros de tecnologia assistiva.</li>
+<li><strong>Exclusão educacional.</strong> Falta de marcação semântica em HTML, de contraste, de menus acessíveis por teclado e de vídeos em Libras (L1 da comunidade surda) leva à desmotivação e à evasão escolar.</li>
+</ul>
+<h2>Dados e estatísticas</h2>
+<p>De acordo com o IBGE, mais de 17 milhões de pessoas têm algum tipo de deficiência no Brasil, e as deficiências visual e auditiva estão entre as mais expressivas. Pesquisas sobre sites brasileiros apontam que menos de 1% das plataformas web cumprem integralmente as diretrizes de acessibilidade digital (WCAG/eMAG), o que torna a internet educacional um ambiente em grande parte inalcançável para essa população.</p>
+</div>
+</div></main>
+<footer class="site"><div class="wrap">PEA, Projeto Estudantil Acessível.<br>IFMS, Campus Três Lagoas, Curso Técnico em Informática.</div></footer>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>new window.VLibras.Widget('https://vlibras.gov.br/app');</script>
+</body>
 </html>

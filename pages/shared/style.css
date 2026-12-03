@@ -1,0 +1,51 @@
+:root{--g:#1b6b35;--g2:#e6f2ea;--r:#c1272d;--bg:#f4f7f5;--tx:#15201a;--bd:#c3d0c8;--card:#fff;--on:#fff;--f:#0b57d0}
+[data-contrast]{--g:#ffe14d;--g2:#000;--r:#ff7b7b;--bg:#000;--tx:#fff;--bd:#fff;--card:#000;--on:#000;--f:#00e5ff}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--tx);font:1.0625rem/1.6 "Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif}
+a{color:var(--g)}
+:focus-visible{outline:3px solid var(--f);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;z-index:9;padding:.5rem 1rem;background:var(--card);color:var(--tx)}
+.wrap{width:min(1100px,100% - 2rem);margin-inline:auto}
+header.site{background:var(--card);border-bottom:6px solid var(--g)}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;padding-block:.75rem}
+.brand{display:flex;align-items:center;gap:1rem;margin-right:auto;color:var(--tx);text-decoration:none}
+.brand img{width:72px;height:72px;background:#fff;border-radius:8px}
+.brand b{display:block;font-size:2rem;line-height:1;color:var(--g)}
+.tools{display:flex;gap:.5rem}
+.tools button,.btn{font:inherit;font-weight:700;padding:.45rem .9rem;border:2px solid var(--g);border-radius:8px;background:var(--card);color:var(--g);cursor:pointer}
+.tools button[aria-pressed=true],.btn{background:var(--g);color:var(--on)}
+.btn{padding:.75rem 1.5rem;justify-self:start}
+nav ul{display:flex;flex-wrap:wrap;gap:.5rem;margin:0;padding:0 0 .9rem;list-style:none}
+nav a{display:flex;align-items:center;gap:.5rem;padding:.5rem 1rem;border:2px solid var(--bd);border-radius:999px;background:var(--card);color:var(--tx);font-weight:700;text-decoration:none}
+nav a:hover{border-color:var(--g)}
+nav a[aria-current=page]{background:var(--g);border-color:var(--g);color:var(--on)}
+nav img{width:1.25rem;height:1.25rem}
+[aria-current=page] img{filter:invert(1)}
+[data-contrast] nav img{filter:invert(1)}[data-contrast] [aria-current=page] img{filter:none}
+main{flex:1;padding-block:1.75rem 3rem}
+h1{margin:0 0 .5rem;font-size:2rem;line-height:1.2}
+.text{max-width:70ch}.text h2,main>.wrap>h2{margin:2rem 0 .5rem}
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:1.5rem;margin-top:1.5rem}
+.panel{padding:1.25rem;border:2px solid var(--bd);border-radius:16px;background:var(--card)}
+.panel h2{display:flex;align-items:center;gap:.6rem;margin:0 0 1rem;font-size:1.5rem}
+.panel h2::before{content:"";width:.85em;height:.85em;border-radius:50%;background:var(--r)}
+.subjects,.cards,.keys{margin:0;padding:0;list-style:none}
+.subjects{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:.6rem}
+.subjects a{display:flex;align-items:center;gap:.7rem;padding:.5rem;border:2px solid var(--bd);border-radius:10px;color:var(--tx);font-weight:700;text-decoration:none}
+.subjects a:hover{border-color:var(--g);background:var(--g2)}
+.subjects span{display:grid;place-items:center;flex:none;width:2.5rem;height:2.5rem;border-radius:8px;background:var(--g2);font-size:1.4rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-block:1rem}
+.cards li{padding:1rem;border:2px solid var(--bd);border-top:6px solid var(--r);border-radius:12px;background:var(--card)}
+.keys li{margin-bottom:.6rem}
+kbd{padding:.1rem .65rem;border:2px solid var(--tx);border-bottom-width:4px;border-radius:6px;font:inherit;font-weight:700}
+form{display:grid;gap:1rem;max-width:36rem;margin-top:1rem}
+label{display:block;margin-bottom:.25rem;font-weight:700}
+input,textarea{width:100%;padding:.65rem;border:2px solid var(--tx);border-radius:8px;background:var(--card);color:var(--tx);font:inherit}
+footer.site{padding:1rem 0;background:var(--g);color:var(--on);font-size:.95rem}
+@media (prefers-reduced-motion:no-preference){a,button{transition:background-color .15s,border-color .15s}}
+.grupo{margin:2rem 0 .75rem;font-size:1.35rem}
+details{margin-bottom:.6rem;border:2px solid var(--bd);border-radius:12px;background:var(--card)}
+summary{padding:.75rem 1rem;font-weight:700;font-size:1.1rem;cursor:pointer}
+details[open]{border-color:var(--g)}
+.serie{padding:0 1rem 1rem;max-width:70ch}
+.serie h3{margin:.5rem 0 .25rem;font-size:1rem}
